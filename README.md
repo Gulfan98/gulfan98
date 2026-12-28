@@ -11,9 +11,15 @@
 - HTML & CSS
 - Git & GitHub
 
-## Featured Project
-- [Responsive Login Page](https://github.com/gulfan98/responsive-login-page) — HTML and CSS frontend demo
+## Featured Projects
+
+### 1. Responsive Login Page
+- [Source Code](https://github.com/gulfan98/responsive-login-page)
 - [Live Demo](https://gulfan98.github.io/responsive-login-page/)
+
+### 2. DSA Visualizer
+- [Source Code](https://github.com/gulfan98/DSA-Visualizer)
+- [Live Demo](https://gulfan98.github.io/DSA-Visualizer/)
 
 ## Currently Working On
 - Solving DSA problems
