@@ -12,9 +12,17 @@
 - Git & GitHub
 
 ## Featured Project
-- [Responsive Login Page](https://github.com/gulfan98/MyProject) — HTML and CSS frontend demo
-- - [Live Demo](https://gulfan98.github.io/responsive-login-page/login.html)
+- [Responsive Login Page](https://github.com/gulfan98/responsive-login-page) — HTML and CSS frontend demo
+- [Live Demo](https://gulfan98.github.io/responsive-login-page/)
 
 ## Currently Working On
 - Solving DSA problems
 - Building projects and documenting what I learn
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gulfan98&show_icons=true&theme=tokyonight)
+
+## 💻 Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gulfan98&layout=compact&theme=tokyonight)
