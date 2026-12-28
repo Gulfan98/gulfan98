@@ -21,8 +21,8 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gulfan98&show_icons=true&theme=tokyonight&cache_seconds=86400)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=gulfan98&show_icons=true&theme=tokyonight)
 
 ## 💻 Top Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gulfan98&layout=compact&theme=tokyonight&cache_seconds=86400)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=gulfan98&layout=compact&theme=tokyonight)
