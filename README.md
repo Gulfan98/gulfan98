@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Gulfan Khan 👋
 
-<!--
-**Gulfan98/gulfan98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE | IILM University  
+📚 Preparing for GATE CSE 2028  
+💻 Currently learning DSA and Algorithms
 
-Here are some ideas to get you started:
+## Skills
+- C Programming
+- Java
+- Python
+- Git & GitHub
+- Data Structures and Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Goals
+- Solve DSA problems regularly
+- Build meaningful projects
+- Prepare for GATE 2028
+
+## GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gulfan98&show_icons=true)
