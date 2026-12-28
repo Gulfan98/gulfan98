@@ -14,5 +14,4 @@
 - Solve DSA problems regularly
 - Build meaningful projects
 
-## GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gulfan98&show_icons=true)
+
