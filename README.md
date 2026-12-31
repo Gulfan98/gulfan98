@@ -21,6 +21,11 @@
 - [Source Code](https://github.com/gulfan98/DSA-Visualizer)
 - [Live Demo](https://gulfan98.github.io/DSA-Visualizer/)
 
+### 3. Student Management System
+- Java, MySQL and JDBC based application
+- Add, View, Update and Delete student records
+- [Source Code](https://github.com/Gulfan98/Student-Management-System)
+  
 ## Currently Working On
 - Solving DSA problems
 - Building projects and documenting what I learn
